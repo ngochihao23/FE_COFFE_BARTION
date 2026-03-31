@@ -1,0 +1,43 @@
+.top-banner {
+  background-image: url('../../../assets/img/image 16.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center 40px; /* đẩy hình lên 50px, lấy phần trên */
+  height: 700px;
+  position: relative;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+
+.top-banner h1 {
+  position: absolute;
+  bottom: 250px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  font-size: 60px;
+  font-weight: bold;
+  letter-spacing : 15px ;
+  font-family : "Poppins" !important;
+}
+.map-eng {
+  width: 100vh;       /* Chiếm toàn bộ chiều ngang */
+  height: 500vh;     /* Tăng chiều cao, ví dụ 500px */
+  border: none;
+}
+.banner-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0;
+  z-index: 2;
+}
+.footer-overlay {
+  background-color: rgba(0, 0, 0, 0.65); /* điều chỉnh độ tối tại đây */
+  z-index: 0;
+}
+.font-poping {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+
+}

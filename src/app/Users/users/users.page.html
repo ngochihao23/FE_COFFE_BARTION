@@ -1,0 +1,76 @@
+<div class="app-container">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">☕ CoffeeSoft</div>
+    <ul class="menu">
+      <li routerLink="/admin" routerLinkActive="active">Hệ thống</li>
+      <li routerLink="/admin" routerLinkActive="active">DashBoard</li>
+      <li routerLink="/users" routerLinkActive="active">Nhân Viên</li>
+      <li routerLink="/store" routerLinkActive="active">Cửa hàng</li>
+      <li routerLink="/table" routerLinkActive="active">Bàn</li>
+      <li routerLink="/discount" routerLinkActive="active">Khuyến mãi</li>
+      <li routerLink="/noibo" routerLinkActive="active">Nội Bộ</li>
+      <li routerLink="/order" routerLinkActive="active">Đặt và Thanh Toán</li>
+      <li routerLink="/report" routerLinkActive="active">Báo cáo</li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-content mt-5">
+    <ion-row class="w-100">
+      <ion-col size="12">
+
+        <!-- Tìm kiếm -->
+        <ion-item>
+          <ion-label position="floating">Tìm kiếm nhân viên</ion-label>
+          <ion-input [(ngModel)]="searchText" clearInput></ion-input>
+        </ion-item>
+
+        <!-- Nút chức năng -->
+        <ion-row class="ion-padding">
+          <ion-col size="auto">
+            <ion-button color="success" (click)="onAddUser()">
+              <ion-icon slot="start" name="add-circle-outline"></ion-icon>
+              Thêm
+            </ion-button>
+          </ion-col>
+          <ion-col size="auto">
+            <ion-button color="warning" (click)="onEditUser()">
+              <ion-icon slot="start" name="create-outline"></ion-icon>
+              Sửa
+            </ion-button>
+          </ion-col>
+          <ion-col size="auto">
+            <ion-button color="danger" (click)="onDeleteUser()">
+              <ion-icon slot="start" name="trash-outline"></ion-icon>
+              Xóa
+            </ion-button>
+          </ion-col>
+        </ion-row>
+
+        <!-- Bảng nhân viên -->
+        <ion-grid>
+          <ion-row class="table-header ion-text-center">
+            <ion-col><strong>Username</strong></ion-col>
+            <ion-col><strong>Full Name</strong></ion-col>
+            <ion-col><strong>Email</strong></ion-col>
+            <ion-col><strong>Chức vụ</strong></ion-col>
+          </ion-row>
+
+          <ion-row *ngFor="let user of filteredUsers" class="ion-text-center">
+            <ion-col>{{ user.username }}</ion-col>
+            <ion-col>{{ user.fullname }}</ion-col>
+            <ion-col>{{ user.email }}</ion-col>
+            <ion-col>{{ user.role }}</ion-col>
+          </ion-row>
+        </ion-grid>
+
+        <!-- Không có dữ liệu -->
+        <div *ngIf="filteredUsers.length === 0" class="ion-text-center ion-padding">
+          <p>Không có nhân viên nào.</p>
+        </div>
+
+      </ion-col>
+    </ion-row>
+  </div>
+</div>

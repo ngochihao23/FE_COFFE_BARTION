@@ -1,0 +1,53 @@
+<ion-content [fullscreen]="true" class="register-content">
+  <div class="register-container">
+    <!-- Left image -->
+    <div class="register-left">
+      <img src="assets/img/sectioncf.png" alt="coffee background" />
+    </div>
+
+    <!-- Right form -->
+    <div class="register-right">
+      <div class="register-box">
+        <div class="logo">
+          <img src="assets/icon/Logo.png" alt="Cafe Beans Logo" />
+          <h2>Caffee <strong>Barton</strong></h2>
+        </div>
+
+        <h3>Join Us, Create your account</h3>
+
+        <form>
+          <label>Full Name</label>
+          <input type="text" placeholder="Your full name" required />
+
+          <label>Email address</label>
+          <input type="email" placeholder="Email address" required />
+
+          <label>Password</label>
+          <div class="password-group">
+            <input type="password" placeholder="Password" required />
+            <span class="toggle-password">👁️</span>
+          </div>
+
+          <label>Confirm Password</label>
+          <input type="password" placeholder="Re-enter password" required />
+
+          <div class="options">
+            <label><input type="checkbox" required /> I agree to the terms</label>
+          </div>
+
+          <button type="submit" class="register-btn">Sign Up</button>
+
+          <div class="divider">Or</div>
+
+          <button type="button" class="google-btn">
+            <span class="google-icon">G</span> Sign up with Google
+          </button>
+
+          <p class="login-link">
+            Already have an account? <a href="/login">Sign in</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+</ion-content>

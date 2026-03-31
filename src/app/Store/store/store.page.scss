@@ -1,0 +1,125 @@
+ion-row.table-header {
+  font-size: 1.1rem;
+  letter-spacing: 0.05em;
+}
+
+ion-row.table-row ion-col {
+  padding: 12px 8px;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Responsive nhỏ hơn 576px: hiển thị theo dạng block */
+@media (max-width: 575px) {
+  ion-grid {
+    padding: 0 10px;
+  }
+  ion-row.table-header {
+    display: none; /* Ẩn header trên mobile */
+  }
+  ion-row.table-row {
+    display: block;
+    margin-bottom: 12px;
+    background: #f9f9f9;
+    border-radius: 6px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+    padding: 12px 10px;
+  }
+  ion-row.table-row ion-col {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    border: none;
+    font-size: 1rem;
+  }
+  ion-row.table-row ion-col::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #3880ff;
+  }
+}
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-left: 3px solid transparent;
+}
+
+.menu li:hover,
+.menu li.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left: 3px solid #ffb74d;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 14px;
+  background-color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.app-container {
+  display: flex;
+  height: 100vh; /* Đảm bảo full chiều cao màn hình */
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #1e1e2f, #2e2e42);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+  height: 100vh; /* Quan trọng: kéo dài xuống cuối */
+  position: sticky;
+  top: 0;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+.sidebar {
+  width: 200px;
+  background-color: #1e1e2f;
+  padding: 20px 10px;
+  color: white;
+  border-right: 2px solid #333;
+  min-height: 100vh;
+}
+.sidebar .logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.sidebar .menu li {
+  list-style: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}

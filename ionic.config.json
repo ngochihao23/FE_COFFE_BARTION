@@ -1,7 +1,0 @@
-{
-  "name": "QUANCFMANAGER",
-  "integrations": {
-    "capacitor": {}
-  },
-  "type": "angular"
-}

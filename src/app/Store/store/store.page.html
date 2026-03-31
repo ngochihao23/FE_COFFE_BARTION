@@ -1,0 +1,99 @@
+<div class="app-container d-flex">
+  <!-- Sidebar -->
+  <!-- Nút mở sidebar cho mobile -->
+  <!-- Nút mở sidebar chỉ hiện trên mobile -->
+  <button class="sidebar-toggle d-md-none" (click)="toggleSidebar()">
+    ☰
+  </button>
+
+  <!-- Sidebar -->
+  <div class="sidebar" [class.sidebar-mobile-visible]="isSidebarVisible">
+    <div class="logo">☕ CoffeeSoft</div>
+    <ul class="menu">
+      <li routerLink="./admin">Hệ thống</li>
+      <li routerLink="/admin">DashBoard</li>
+      <li routerLink="/users">Nhân Viên</li>
+      <li class="active" routerLink="/store">Cửa hàng</li>
+      <li routerLink="/table">Bàn</li>
+      <li routerLink="/discount">Khuyến mãi</li>
+      <li routerLink="/noibo">Nội Bộ</li>
+      <li routerLink="/order">Đặt và Thanh Toán</li>
+      <li routerLink="/report">Báo cáo</li>
+    </ul>
+  </div>
+
+
+
+  <!-- Main content -->
+  <div class="main-content mt-5 ">
+    <!-- Nút chức năng -->
+    <ion-row class="ion-justify-content-center gap-2 py-4">
+      <ion-button color="success" >
+        <ion-icon slot="start" name="add-circle-outline"></ion-icon>
+        Thêm
+      </ion-button>
+      <ion-button color="warning">
+        <ion-icon slot="start" name="create-outline"></ion-icon>
+        Sửa
+      </ion-button>
+      <ion-button color="danger">
+        <ion-icon slot="start" name="trash-outline"></ion-icon>
+        Xóa
+      </ion-button>
+    </ion-row>
+
+
+    <!-- Bảng dữ liệu -->
+    <div style="overflow-x: auto;">
+      <ion-grid class="ion-padding ion-text-center" style="min-width: 600px;">
+        <!-- Header -->
+        <ion-row class="ion-justify-content-center" style="background:#3880ff; color:#fff; font-weight: 600;">
+          <ion-col size="2">Mã cửa hàng</ion-col>
+          <ion-col size="3">Tên cửa hàng</ion-col>
+          <ion-col size="3">Người quản lý</ion-col>
+          <ion-col size="3">Địa chỉ</ion-col>
+          <ion-col size="1">SĐT</ion-col>
+        </ion-row>
+
+        <!-- Data Rows -->
+        <ion-row style="background:#f9faff;">
+          <ion-col size="2">ST01</ion-col>
+          <ion-col size="3">Cà Phê Hoa Sữa</ion-col>
+          <ion-col size="3">Nguyễn Văn A</ion-col>
+          <ion-col size="3">123 Đường A, Quận 1</ion-col>
+          <ion-col size="1">0901234567</ion-col>
+        </ion-row>
+        <ion-row>
+          <ion-col size="2">ST02</ion-col>
+          <ion-col size="3">Bánh Mì Ngon</ion-col>
+          <ion-col size="3">Trần Thị B</ion-col>
+          <ion-col size="3">456 Đường B, Quận 3</ion-col>
+          <ion-col size="1">0987654321</ion-col>
+        </ion-row>
+        <ion-row style="background:#f9faff;">
+          <ion-col size="2">ST03</ion-col>
+          <ion-col size="3">Trà Sữa Ngon</ion-col>
+          <ion-col size="3">Lê Văn C</ion-col>
+          <ion-col size="3">789 Đường C, Quận 5</ion-col>
+          <ion-col size="1">0912345678</ion-col>
+        </ion-row>
+        <ion-row>
+          <ion-col size="2">ST04</ion-col>
+          <ion-col size="3">Quán Ăn Mẹ Nấu</ion-col>
+          <ion-col size="3">Phạm Thị D</ion-col>
+          <ion-col size="3">321 Đường D, Quận 7</ion-col>
+          <ion-col size="1">0923456789</ion-col>
+        </ion-row>
+      </ion-grid>
+    </div>
+
+    <!-- Pagination -->
+    <ion-footer class="ion-text-center ion-padding" style="--background: transparent;">
+      <ion-button fill="clear" size="small" color="medium">⏮️</ion-button>
+      <ion-button fill="clear" size="small" color="medium">◀️</ion-button>
+      Trang <strong>1</strong> / 3
+      <ion-button fill="clear" size="small" color="medium">▶️</ion-button>
+      <ion-button fill="clear" size="small" color="medium">⏭️</ion-button>
+    </ion-footer>
+  </div>
+</div>

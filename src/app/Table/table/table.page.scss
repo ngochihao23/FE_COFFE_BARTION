@@ -1,0 +1,115 @@
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  padding: 14px 20px;
+  cursor: pointer;
+  transition: background 0.3s;
+  border-left: 3px solid transparent;
+}
+
+.menu li:hover,
+.menu li.active {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-left: 3px solid #ffb74d;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-size: 14px;
+  background-color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.app-container {
+  display: flex;
+  height: 100vh; /* Đảm bảo full chiều cao màn hình */
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #1e1e2f, #2e2e42);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  box-shadow: 3px 0 10px rgba(0,0,0,0.1);
+  height: 100vh; /* Quan trọng: kéo dài xuống cuối */
+  position: sticky;
+  top: 0;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+}
+.table-using {
+  border-left: 6px solid #fbbf24; // màu vàng (Tailwind: yellow-400)
+  background-color: #fffbea;     // nền vàng nhạt
+}
+
+.table-empty {
+  border-left: 6px solid #22c55e; // màu xanh lá (Tailwind: green-500)
+  background-color: #f0fdf4;      // nền xanh nhạt
+}
+.sidebar {
+  width: 200px;
+  background-color: #1e1e2f;
+  padding: 20px 10px;
+  color: white;
+  border-right: 2px solid #333;
+  min-height: 100vh;
+}
+.sidebar .logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.sidebar .menu li {
+  list-style: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.sidebar .menu li:hover,
+.sidebar .menu li.active {
+  background-color: #3a3a4f;
+  color: #ffc107;
+}
+ion-card.table-using {
+  background: #fffbe6;
+}
+ion-card.table-empty {
+  background: #f4f6f8;
+}
+ion-card {
+  transition: all 0.3s ease-in-out;
+}
+ion-popover::part(content) {
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+ion-item {
+  border-bottom: 1px solid #eee;
+}
